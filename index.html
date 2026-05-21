@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TKD Generator</title>
+  <meta name="description" content="TKD Generator - Create sleek AI images using powerful prompts." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow-bg"></div>
+
+  <header>
+    <div class="logo">TKD <span>Generator</span></div>
+    <nav>
+      <a href="#generator">Generate</a>
+      <a href="#examples">Examples</a>
+      <a href="#tutorial">Tutorial</a>
+      <a href="#launch">Launch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="badge">AI Image Generator • Powered by Your Prompt</div>
+        <h1>Create <span>Neon</span><br />AI Photos</h1>
+        <p>
+          TKD Generator is a sleek AI image generation website where users can type a prompt,
+          choose style settings, view examples, and learn how to create beautiful AI photos.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#generator">Start Generating</a>
+          <a class="btn btn-secondary" href="#tutorial">View Tutorial</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="preview-img">
+          <div class="floating-label">Example: Couple riding bike in Switzerland</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="generator">
+      <h2 class="section-title">AI Image <span>Generator</span></h2>
+      <p class="section-subtitle">
+        Enter your prompt and generate AI images. Backend API keeps your NVIDIA API key secure.
+      </p>
+
+      <div class="generator-box">
+        <textarea id="prompt" placeholder="Example: a cinematic couple riding a bike in Switzerland, neon sunset, ultra realistic"></textarea>
+
+        <div class="grid-3">
+          <select id="style">
+            <option>Realistic</option>
+            <option>Cinematic</option>
+            <option>Anime</option>
+            <option>Cyberpunk</option>
+            <option>Fantasy</option>
+          </select>
+          <select id="size">
+            <option value="1024x1024">1024 x 1024</option>
+            <option value="768x1024">768 x 1024</option>
+            <option value="1024x768">1024 x 768</option>
+          </select>
+          <input id="seed" type="number" value="0" placeholder="Seed" />
+        </div>
+
+        <button class="btn btn-primary full-btn" onclick="generateImage()">Generate Image</button>
+        <p id="status"></p>
+        <div id="result"></div>
+      </div>
+    </section>
+
+    <section id="examples">
+      <h2 class="section-title">Generated <span>Examples</span></h2>
+      <p class="section-subtitle">Show users sample results so they understand what TKD Generator can create.</p>
+
+      <div class="gallery">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Switzerland landscape example" />
+          <div>Couple bike ride in Switzerland</div>
+        </div>
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80" alt="Cyberpunk city example" />
+          <div>Cyberpunk neon city portrait</div>
+        </div>
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1520975682031-a5d7f61f5a68?auto=format&fit=crop&w=900&q=80" alt="Mountain fantasy example" />
+          <div>Fantasy mountain adventure</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tutorial">
+      <h2 class="section-title">Tutorial <span>Center</span></h2>
+      <p class="section-subtitle">Learn how to generate better AI images with simple prompt guidance.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Write Prompt</h3>
+          <p>Describe subject, place, mood, camera angle, lighting, and style.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Select Style</h3>
+          <p>Choose realistic, cinematic, anime, cyberpunk, or fantasy style.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Generate</h3>
+          <p>Click generate and wait for the AI image to appear.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Download</h3>
+          <p>Right-click or tap-hold the image and save it.</p>
+        </div>
+      </div>
+
+      <div class="tutorial-box">
+        <details open>
+          <summary>How to write a powerful prompt?</summary>
+          <p>Use this formula: subject + action + location + lighting + camera angle + style.</p>
+        </details>
+        <details>
+          <summary>How to launch this website?</summary>
+          <p>Upload the folder to GitHub and deploy it on Render, Vercel, or Railway. Add your NVIDIA_API_KEY in environment variables.</p>
+        </details>
+        <details>
+          <summary>Important API safety note</summary>
+          <p>Never put your NVIDIA API key directly inside frontend HTML or JavaScript.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="launch">
+      <h2 class="section-title">Ready to <span>Launch</span></h2>
+      <p class="section-subtitle">
+        This project includes frontend files, backend server, and deployment instructions.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 TKD Generator. Built with neon creativity.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
